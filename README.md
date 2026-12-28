@@ -32,7 +32,7 @@ A curated collection of **9 theatrical dark-mode anime UI themes** with **60fps 
 ## Quick Install
 
 ```bash
-git clone https://github.com/lexnguyen/antigravity-anime-themes.git
+git clone https://github.com/mrlexz/antigravity-anime-themes.git
 cd antigravity-anime-themes
 ./install.sh
 ```
