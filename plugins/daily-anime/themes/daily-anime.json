@@ -1,0 +1,57 @@
+{
+  "id": "daily-anime",
+  "label": "Daily Anime",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0c0908",
+    "foreground": "#efe5e0",
+    "primary": "#cc3b2b",
+    "primaryForeground": "#fff6f5",
+    "codeForeground": "#f0c2b4",
+    "sidebar": "#080605",
+    "card": "#181210",
+    "homeGlow": "#e04f3e29",
+    "border": "#efe5e014",
+    "cardBorder": "#e04f3e2e",
+    "link": "#5cd1e0",
+    "success": "#68c796",
+    "warning": "#f0b459",
+    "error": "#ff685c",
+    "sidebarStrong": "#050303",
+    "cardStrong": "#221a17",
+    "borderStrong": "#efe5e028",
+    "cardBorderStrong": "#e04f3e4d"
+  },
+  "syntax": {
+    "comment": "#96827c",
+    "punctuation": "#ad9993",
+    "property": "#6ed6e3",
+    "deleted": "#ff685c",
+    "inserted": "#68c796",
+    "tag": "#f26b5c",
+    "constant": "#f0b459",
+    "number": "#f0b459",
+    "string": "#8ad1a8",
+    "attrName": "#d49ce8",
+    "builtin": "#5cd1e0",
+    "operator": "#c2ada7",
+    "variable": "#efe5e0",
+    "attrValue": "#8ad1a8",
+    "keyword": "#f2745c",
+    "function": "#6ed6e3",
+    "className": "#f2c272",
+    "regex": "#76d9cc"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "gojo-satoru",
+  "label": "Gojo Satoru",
+  "mode": "dark",
+  "seeds": {
+    "background": "#090812",
+    "foreground": "#e6e8f7",
+    "primary": "#6f4ce6",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#b9d4ff",
+    "sidebar": "#06050d",
+    "card": "#131124",
+    "homeGlow": "#7c5cff29",
+    "border": "#e6e8f714",
+    "cardBorder": "#7c5cff30",
+    "link": "#7dd4ff",
+    "success": "#64cca0",
+    "warning": "#e6bc6a",
+    "error": "#f06882",
+    "sidebarStrong": "#040308",
+    "cardStrong": "#1a1730",
+    "borderStrong": "#e6e8f728",
+    "cardBorderStrong": "#7c5cff50"
+  },
+  "syntax": {
+    "comment": "#8784a8",
+    "punctuation": "#9e9bc0",
+    "property": "#88d6ff",
+    "deleted": "#f06882",
+    "inserted": "#64cca0",
+    "tag": "#e078b4",
+    "constant": "#e6bc6a",
+    "number": "#e6bc6a",
+    "string": "#7fd4b2",
+    "attrName": "#b89cff",
+    "builtin": "#7dd4ff",
+    "operator": "#b0add1",
+    "variable": "#e6e8f7",
+    "attrValue": "#7fd4b2",
+    "keyword": "#c494ff",
+    "function": "#7dd4ff",
+    "className": "#e8c482",
+    "regex": "#76e0d4"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/gojo-home.svg", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/gojo-chat.svg", "rendering": "auto", "opacity": 0.92 }
+  }
+}

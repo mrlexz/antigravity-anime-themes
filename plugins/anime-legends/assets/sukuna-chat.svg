@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1344 756" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="cSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b0a10"/>
+      <stop offset="32%" stop-color="#0c0709"/>
+      <stop offset="100%" stop-color="#0c0709"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="58%">
+      <stop offset="0%" stop-color="#d92638" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#2b0a10" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0c0709" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="leftGlow" cx="0%" cy="62%" r="36%">
+      <stop offset="0%" stop-color="#ff4d5c" stop-opacity="0.16"/>
+      <stop offset="65%" stop-color="#6e0d1a" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0c0709" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rightGlow" cx="100%" cy="62%" r="36%">
+      <stop offset="0%" stop-color="#ff4d5c" stop-opacity="0.16"/>
+      <stop offset="65%" stop-color="#6e0d1a" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0c0709" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sp1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="42%" stop-color="#ff4d5c" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0c0709" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sp2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#ff9452" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0c0709" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cMist" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5c0f1b" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#5c0f1b" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#5c0f1b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .tp { animation: tPulse 11s ease-in-out infinite; }
+    .ma { animation: mDrift 28s ease-in-out infinite alternate; }
+    .p1 { animation: rise 13s ease-in infinite; }
+    .p2 { animation: rise 17s ease-in infinite; animation-delay: -5.4s; }
+    .p3 { animation: rise 15s ease-in infinite; animation-delay: -9.8s; }
+    .p4 { animation: rise 19s ease-in infinite; animation-delay: -2.6s; }
+    .p5 { animation: rise 14s ease-in infinite; animation-delay: -7.5s; }
+    .p6 { animation: rise 16s ease-in infinite; animation-delay: -11.2s; }
+    @keyframes tPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 0.92; } }
+    @keyframes mDrift { from { transform: translateX(-60px); } to { transform: translateX(60px); } }
+    @keyframes rise {
+      0% { transform: translateY(0px) scale(1); opacity: 0; }
+      18% { opacity: 0.65; }
+      82% { opacity: 0.36; }
+      100% { transform: translateY(-440px) scale(0.25); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .tp, .ma, .p1, .p2, .p3, .p4, .p5, .p6 { animation: none; }
+    }
+  </style>
+  <rect width="1344" height="756" fill="url(#cSky)"/>
+  <rect class="tp" width="1344" height="430" fill="url(#topGlow)"/>
+  <rect width="1344" height="756" fill="url(#leftGlow)"/>
+  <rect width="1344" height="756" fill="url(#rightGlow)"/>
+  <ellipse class="ma" cx="672" cy="705" rx="640" ry="62" fill="url(#cMist)"/>
+  <g>
+    <circle class="p1" cx="92" cy="710" r="3.1" fill="url(#sp1)"/>
+    <circle class="p2" cx="182" cy="730" r="2.5" fill="url(#sp2)"/>
+    <circle class="p3" cx="1158" cy="712" r="3.2" fill="url(#sp1)"/>
+    <circle class="p4" cx="1248" cy="732" r="2.6" fill="url(#sp2)"/>
+    <circle class="p5" cx="136" cy="742" r="2.3" fill="url(#sp1)"/>
+    <circle class="p6" cx="1206" cy="740" r="2.4" fill="url(#sp2)"/>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+{
+  "id": "sung-jin-woo",
+  "label": "Sung Jin-Woo",
+  "mode": "dark",
+  "seeds": {
+    "background": "#070812",
+    "foreground": "#e3e6f7",
+    "primary": "#5948e0",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#a6c8ff",
+    "sidebar": "#04050c",
+    "card": "#101224",
+    "homeGlow": "#6b5cff2b",
+    "border": "#e3e6f714",
+    "cardBorder": "#6b5cff30",
+    "link": "#66c2ff",
+    "success": "#60cca4",
+    "warning": "#e6b86a",
+    "error": "#f0687d",
+    "sidebarStrong": "#020308",
+    "cardStrong": "#171a33",
+    "borderStrong": "#e3e6f728",
+    "cardBorderStrong": "#6b5cff52"
+  },
+  "syntax": {
+    "comment": "#7c82a3",
+    "punctuation": "#949bbd",
+    "property": "#7ec4ff",
+    "deleted": "#f0687d",
+    "inserted": "#60cca4",
+    "tag": "#e678a0",
+    "constant": "#e6b86a",
+    "number": "#e6b86a",
+    "string": "#7ad4b8",
+    "attrName": "#b496ff",
+    "builtin": "#66c2ff",
+    "operator": "#a8afd1",
+    "variable": "#e3e6f7",
+    "attrValue": "#7ad4b8",
+    "keyword": "#b08cff",
+    "function": "#6ec8ff",
+    "className": "#e8c282",
+    "regex": "#6edcd4"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/jinwoo-home.svg", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/jinwoo-chat.svg", "rendering": "auto", "opacity": 0.92 }
+  }
+}

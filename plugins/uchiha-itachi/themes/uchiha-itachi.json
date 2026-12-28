@@ -1,0 +1,57 @@
+{
+  "id": "uchiha-itachi",
+  "label": "Uchiha Itachi",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b090c",
+    "foreground": "#e7e0e4",
+    "primary": "#c92a3b",
+    "primaryForeground": "#fff5f6",
+    "codeForeground": "#e8b4bc",
+    "sidebar": "#080609",
+    "card": "#141016",
+    "homeGlow": "#c92a3b24",
+    "border": "#e7e0e414",
+    "cardBorder": "#c92a3b2b",
+    "link": "#e86472",
+    "success": "#6ebf8b",
+    "warning": "#e0a960",
+    "error": "#f06570",
+    "sidebarStrong": "#050406",
+    "cardStrong": "#1b151d",
+    "borderStrong": "#e7e0e428",
+    "cardBorderStrong": "#c92a3b47"
+  },
+  "syntax": {
+    "comment": "#8c7d85",
+    "punctuation": "#a3949c",
+    "property": "#e0828d",
+    "deleted": "#f06570",
+    "inserted": "#6ebf8b",
+    "tag": "#e65c6b",
+    "constant": "#e0a960",
+    "number": "#e0a960",
+    "string": "#8ec9a3",
+    "attrName": "#c49be0",
+    "builtin": "#e87a86",
+    "operator": "#b8a4ae",
+    "variable": "#e7e0e4",
+    "attrValue": "#8ec9a3",
+    "keyword": "#e85668",
+    "function": "#f09a8e",
+    "className": "#e6b97a",
+    "regex": "#7ec4b8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/itachi-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/itachi-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  }
+}

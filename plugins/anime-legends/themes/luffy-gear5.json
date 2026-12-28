@@ -1,0 +1,49 @@
+{
+  "id": "luffy-gear5",
+  "label": "Luffy Gear 5",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b0a12",
+    "foreground": "#ecebf7",
+    "primary": "#7654e0",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#d2c4ff",
+    "sidebar": "#07060d",
+    "card": "#151324",
+    "homeGlow": "#9c7aff29",
+    "border": "#ecebf716",
+    "cardBorder": "#9c7aff30",
+    "link": "#b8a1ff",
+    "success": "#6ed1a4",
+    "warning": "#f0c46c",
+    "error": "#f57084",
+    "sidebarStrong": "#040408",
+    "cardStrong": "#1d1a30",
+    "borderStrong": "#ecebf72b",
+    "cardBorderStrong": "#9c7aff50"
+  },
+  "syntax": {
+    "comment": "#8a85a6",
+    "punctuation": "#a39ec0",
+    "property": "#c4b0ff",
+    "deleted": "#f57084",
+    "inserted": "#6ed1a4",
+    "tag": "#f080a4",
+    "constant": "#f0c46c",
+    "number": "#f0c46c",
+    "string": "#8ce0b8",
+    "attrName": "#d4a6ff",
+    "builtin": "#8cc8ff",
+    "operator": "#b8b3d4",
+    "variable": "#ecebf7",
+    "attrValue": "#8ce0b8",
+    "keyword": "#c4a3ff",
+    "function": "#90ccff",
+    "className": "#f2ce85",
+    "regex": "#80e0d8"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/luffy-home.svg", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/luffy-chat.svg", "rendering": "auto", "opacity": 0.92 }
+  }
+}

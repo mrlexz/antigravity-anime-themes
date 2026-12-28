@@ -1,0 +1,49 @@
+{
+  "id": "ichigo-kurosaki",
+  "label": "Ichigo Kurosaki",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b080b",
+    "foreground": "#ebe4ea",
+    "primary": "#c92a3e",
+    "primaryForeground": "#fff5f7",
+    "codeForeground": "#f0b8c0",
+    "sidebar": "#070507",
+    "card": "#161017",
+    "homeGlow": "#d6364829",
+    "border": "#ebe4ea14",
+    "cardBorder": "#d636482e",
+    "link": "#66b8ff",
+    "success": "#68c79b",
+    "warning": "#ebb360",
+    "error": "#ff6374",
+    "sidebarStrong": "#040304",
+    "cardStrong": "#201721",
+    "borderStrong": "#ebe4ea28",
+    "cardBorderStrong": "#d636484d"
+  },
+  "syntax": {
+    "comment": "#8c7f8c",
+    "punctuation": "#a396a3",
+    "property": "#7ec0ff",
+    "deleted": "#ff6374",
+    "inserted": "#68c79b",
+    "tag": "#f06578",
+    "constant": "#ebb360",
+    "number": "#ebb360",
+    "string": "#88d1aa",
+    "attrName": "#c496f0",
+    "builtin": "#66b8ff",
+    "operator": "#b8aab8",
+    "variable": "#ebe4ea",
+    "attrValue": "#88d1aa",
+    "keyword": "#f26174",
+    "function": "#7ac2ff",
+    "className": "#edc078",
+    "regex": "#76d1cc"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/ichigo-home.svg", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/ichigo-chat.svg", "rendering": "auto", "opacity": 0.92 }
+  }
+}

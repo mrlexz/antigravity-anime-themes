@@ -1,0 +1,57 @@
+{
+  "id": "uchiha-madara",
+  "label": "Uchiha Madara",
+  "mode": "dark",
+  "seeds": {
+    "background": "#090a10",
+    "foreground": "#e4e6f2",
+    "primary": "#485ad6",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#b8c7ff",
+    "sidebar": "#06070c",
+    "card": "#11131e",
+    "homeGlow": "#485ad629",
+    "border": "#e4e6f214",
+    "cardBorder": "#5c70f52e",
+    "link": "#7d94ff",
+    "success": "#68c29a",
+    "warning": "#e6b467",
+    "error": "#f06575",
+    "sidebarStrong": "#040508",
+    "cardStrong": "#171a29",
+    "borderStrong": "#e4e6f228",
+    "cardBorderStrong": "#5c70f54d"
+  },
+  "syntax": {
+    "comment": "#7c839e",
+    "punctuation": "#959db8",
+    "property": "#8ea8ff",
+    "deleted": "#f06575",
+    "inserted": "#68c29a",
+    "tag": "#f06575",
+    "constant": "#e6b467",
+    "number": "#e6b467",
+    "string": "#7fd1ae",
+    "attrName": "#b494f6",
+    "builtin": "#7d94ff",
+    "operator": "#a9b2cf",
+    "variable": "#e4e6f2",
+    "attrValue": "#7fd1ae",
+    "keyword": "#b494f6",
+    "function": "#7aa8ff",
+    "className": "#e8c07d",
+    "regex": "#6ec8cf"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/madara-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/madara-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  }
+}

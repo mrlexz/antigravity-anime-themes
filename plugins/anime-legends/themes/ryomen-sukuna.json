@@ -1,0 +1,49 @@
+{
+  "id": "ryomen-sukuna",
+  "label": "Ryomen Sukuna",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0c0709",
+    "foreground": "#ede0e2",
+    "primary": "#c92438",
+    "primaryForeground": "#fff5f6",
+    "codeForeground": "#f0b4bc",
+    "sidebar": "#080406",
+    "card": "#170e12",
+    "homeGlow": "#d9263829",
+    "border": "#ede0e214",
+    "cardBorder": "#d9263830",
+    "link": "#ff707e",
+    "success": "#6dc28f",
+    "warning": "#eba659",
+    "error": "#ff6370",
+    "sidebarStrong": "#050203",
+    "cardStrong": "#211319",
+    "borderStrong": "#ede0e228",
+    "cardBorderStrong": "#d926384d"
+  },
+  "syntax": {
+    "comment": "#947a80",
+    "punctuation": "#ab9197",
+    "property": "#f08490",
+    "deleted": "#ff6370",
+    "inserted": "#6dc28f",
+    "tag": "#f05b6d",
+    "constant": "#eba659",
+    "number": "#eba659",
+    "string": "#90cca4",
+    "attrName": "#d494e8",
+    "builtin": "#ff7a88",
+    "operator": "#bfa3a9",
+    "variable": "#ede0e2",
+    "attrValue": "#90cca4",
+    "keyword": "#ff5c70",
+    "function": "#f59d82",
+    "className": "#ebb875",
+    "regex": "#7cc9bc"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/sukuna-home.svg", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/sukuna-chat.svg", "rendering": "auto", "opacity": 0.92 }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "roronoa-zoro",
+  "label": "Roronoa Zoro",
+  "mode": "dark",
+  "seeds": {
+    "background": "#070d0b",
+    "foreground": "#e0ede7",
+    "primary": "#38c989",
+    "primaryForeground": "#06140e",
+    "codeForeground": "#9ee3c4",
+    "sidebar": "#040807",
+    "card": "#0f1a16",
+    "homeGlow": "#2ebd7f26",
+    "border": "#e0ede714",
+    "cardBorder": "#38c9892b",
+    "link": "#5ce0a8",
+    "success": "#5ce0a8",
+    "warning": "#e6bc67",
+    "error": "#f06c78",
+    "sidebarStrong": "#020504",
+    "cardStrong": "#15241e",
+    "borderStrong": "#e0ede728",
+    "cardBorderStrong": "#38c9894a"
+  },
+  "syntax": {
+    "comment": "#749487",
+    "punctuation": "#8dad9f",
+    "property": "#70deb0",
+    "deleted": "#f06c78",
+    "inserted": "#5ce0a8",
+    "tag": "#eb7580",
+    "constant": "#e6bc67",
+    "number": "#e6bc67",
+    "string": "#8fe3b2",
+    "attrName": "#b89cf0",
+    "builtin": "#5cd4c4",
+    "operator": "#a1bfb3",
+    "variable": "#e0ede7",
+    "attrValue": "#8fe3b2",
+    "keyword": "#5ce0a8",
+    "function": "#75d6e6",
+    "className": "#e8c47a",
+    "regex": "#7ee6c4"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/zoro-home.svg", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/zoro-chat.svg", "rendering": "auto", "opacity": 0.92 }
+  }
+}
