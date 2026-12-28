@@ -13,7 +13,7 @@ THEMES_DIR = os.path.join(DAILY_DIR, "themes")
 STATE_PATH = os.path.join(DAILY_DIR, "state.json")
 LOG_PATH = os.path.join(DAILY_DIR, "rotate.log")
 
-SOURCE_PLUGINS = ["uchiha-itachi", "uchiha-madara", "anime-legends"]
+SOURCE_PLUGINS = ["anime-legends"]
 
 
 def discover_themes():

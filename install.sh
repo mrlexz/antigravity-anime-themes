@@ -20,7 +20,7 @@ done
 
 mkdir -p "${PLUGINS_DEST}"
 
-for plugin in uchiha-itachi uchiha-madara anime-legends daily-anime; do
+for plugin in anime-legends daily-anime; do
   rm -rf "${PLUGINS_DEST}/${plugin}"
   cp -R "${SCRIPT_DIR}/plugins/${plugin}" "${PLUGINS_DEST}/${plugin}"
   echo "Installed plugin: ${plugin}"

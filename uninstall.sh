@@ -10,7 +10,7 @@ if [[ -f "${PLIST_PATH}" ]]; then
   echo "Removed macOS LaunchAgent schedule."
 fi
 
-for plugin in uchiha-itachi uchiha-madara anime-legends daily-anime; do
+for plugin in anime-legends daily-anime uchiha-itachi uchiha-madara; do
   if [[ -d "${PLUGINS_DEST}/${plugin}" ]]; then
     rm -rf "${PLUGINS_DEST}/${plugin}"
     echo "Removed plugin: ${plugin}"

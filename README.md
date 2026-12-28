@@ -24,10 +24,8 @@ A curated collection of **9 theatrical dark-mode anime UI themes** with **60fps 
 
 | Plugin Directory | Themes Included |
 | :--- | :--- |
-| `plugins/uchiha-itachi` | **Uchiha Itachi** — Tsukuyomi Blood Moon, glowing Sharingan, fluttering Akatsuki cloak & crow feathers |
-| `plugins/uchiha-madara` | **Uchiha Madara** — Perfect Susanoo, Infinite Tsukuyomi moon, billowing hair & cobalt/crimson sparks |
-| `plugins/anime-legends` | **Gojo Satoru**, **Ryomen Sukuna**, **Sung Jin-Woo**, **Roronoa Zoro**, **Luffy Gear 5**, **Ichigo Kurosaki**, **Tanjiro Kamado** |
-| `plugins/daily-anime` | **Daily Anime** — Auto-rotating preset pulling from all installed anime themes |
+| `plugins/anime-legends` | All **9 animated anime themes** in one bundle: **Uchiha Itachi**, **Uchiha Madara**, **Gojo Satoru**, **Ryomen Sukuna**, **Sung Jin-Woo**, **Roronoa Zoro**, **Luffy Gear 5**, **Ichigo Kurosaki**, **Tanjiro Kamado** |
+| `plugins/daily-anime` | **Daily Anime** — Auto-rotating preset pulling from all themes inside `anime-legends` |
 
 ## Quick Install
 
