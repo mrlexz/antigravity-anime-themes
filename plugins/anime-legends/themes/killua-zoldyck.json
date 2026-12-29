@@ -1,0 +1,49 @@
+{
+  "id": "killua-zoldyck",
+  "label": "Killua Zoldyck",
+  "mode": "dark",
+  "seeds": {
+    "background": "#070b12",
+    "foreground": "#e3eef7",
+    "primary": "#1f6ec9",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#a6dcff",
+    "sidebar": "#04070c",
+    "card": "#0f1724",
+    "homeGlow": "#3ea6ff2b",
+    "border": "#e3eef714",
+    "cardBorder": "#3ea6ff30",
+    "link": "#66ccff",
+    "success": "#60d1a8",
+    "warning": "#ebd06c",
+    "error": "#f56c82",
+    "sidebarStrong": "#020408",
+    "cardStrong": "#162133",
+    "borderStrong": "#e3eef728",
+    "cardBorderStrong": "#3ea6ff52"
+  },
+  "syntax": {
+    "comment": "#768ca3",
+    "punctuation": "#8fa5bd",
+    "property": "#7dd4ff",
+    "deleted": "#f56c82",
+    "inserted": "#60d1a8",
+    "tag": "#e87aa0",
+    "constant": "#ebd06c",
+    "number": "#ebd06c",
+    "string": "#7fd9bc",
+    "attrName": "#b4a3ff",
+    "builtin": "#66ccff",
+    "operator": "#a4bad1",
+    "variable": "#e3eef7",
+    "attrValue": "#7fd9bc",
+    "keyword": "#73c2ff",
+    "function": "#a3e4ff",
+    "className": "#edd482",
+    "regex": "#6ee6e0"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/killua-home.svg", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/killua-chat.svg", "rendering": "auto", "opacity": 0.92 }
+  }
+}

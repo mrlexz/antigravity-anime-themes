@@ -1,0 +1,49 @@
+{
+  "id": "eren-yeager",
+  "label": "Eren Yeager",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0c0907",
+    "foreground": "#efe7df",
+    "primary": "#d98732",
+    "primaryForeground": "#140b04",
+    "codeForeground": "#f0cfa8",
+    "sidebar": "#080604",
+    "card": "#18130f",
+    "homeGlow": "#d97a2b29",
+    "border": "#efe7df14",
+    "cardBorder": "#d987322e",
+    "link": "#f0b454",
+    "success": "#78c796",
+    "warning": "#f2c15c",
+    "error": "#f06868",
+    "sidebarStrong": "#050302",
+    "cardStrong": "#221b15",
+    "borderStrong": "#efe7df28",
+    "cardBorderStrong": "#d987324d"
+  },
+  "syntax": {
+    "comment": "#948578",
+    "punctuation": "#ab9c8f",
+    "property": "#f0b875",
+    "deleted": "#f06868",
+    "inserted": "#78c796",
+    "tag": "#eb7868",
+    "constant": "#f2c15c",
+    "number": "#f2c15c",
+    "string": "#94d1a6",
+    "attrName": "#c9a3e6",
+    "builtin": "#f0b454",
+    "operator": "#bfb0a3",
+    "variable": "#efe7df",
+    "attrValue": "#94d1a6",
+    "keyword": "#f09854",
+    "function": "#f5c470",
+    "className": "#e0b384",
+    "regex": "#80cfc4"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/eren-home.svg", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/eren-chat.svg", "rendering": "auto", "opacity": 0.92 }
+  }
+}

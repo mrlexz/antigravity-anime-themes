@@ -1,0 +1,49 @@
+{
+  "id": "levi-ackerman",
+  "label": "Levi Ackerman",
+  "mode": "dark",
+  "seeds": {
+    "background": "#090c0c",
+    "foreground": "#e2e9e9",
+    "primary": "#2e8064",
+    "primaryForeground": "#f5fffb",
+    "codeForeground": "#a6cfc0",
+    "sidebar": "#060808",
+    "card": "#121818",
+    "homeGlow": "#4fa88224",
+    "border": "#e2e9e914",
+    "cardBorder": "#4fa88229",
+    "link": "#7bc4a8",
+    "success": "#6dc79e",
+    "warning": "#dbba76",
+    "error": "#e0727c",
+    "sidebarStrong": "#030505",
+    "cardStrong": "#1a2222",
+    "borderStrong": "#e2e9e928",
+    "cardBorderStrong": "#4fa88247"
+  },
+  "syntax": {
+    "comment": "#7d8f8f",
+    "punctuation": "#94a6a6",
+    "property": "#88ccb4",
+    "deleted": "#e0727c",
+    "inserted": "#6dc79e",
+    "tag": "#d9828c",
+    "constant": "#dbba76",
+    "number": "#dbba76",
+    "string": "#8fcfb0",
+    "attrName": "#b4a6d9",
+    "builtin": "#82bfd4",
+    "operator": "#a8baba",
+    "variable": "#e2e9e9",
+    "attrValue": "#8fcfb0",
+    "keyword": "#7bc4a8",
+    "function": "#8ac4d9",
+    "className": "#dec28a",
+    "regex": "#80ccc4"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/levi-home.svg", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/levi-chat.svg", "rendering": "auto", "opacity": 0.92 }
+  }
+}

@@ -1,6 +1,6 @@
 # Antigravity Anime Themes
 
-A curated collection of **9 theatrical dark-mode anime UI themes** with **60fps Live2D-style animated SVG wallpapers** (Home & Chat) and an optional **Daily Anime auto-rotator** for Google Antigravity.
+A curated collection of **12 theatrical dark-mode anime UI themes** with **60fps Live2D-style animated SVG wallpapers** (Home & Chat) and an optional **Daily Anime auto-rotator** for Google Antigravity.
 
 ## Preview Gallery
 
@@ -11,6 +11,8 @@ A curated collection of **9 theatrical dark-mode anime UI themes** with **60fps 
 | ![Ryomen Sukuna](previews/sukuna.jpg) | ![Sung Jin-Woo](previews/jinwoo.jpg) | ![Roronoa Zoro](previews/zoro.jpg) |
 | **Luffy Gear 5** | **Ichigo Kurosaki** | **Tanjiro Kamado** |
 | ![Luffy Gear 5](previews/luffy.jpg) | ![Ichigo Kurosaki](previews/ichigo.jpg) | ![Tanjiro Kamado](previews/tanjiro.jpg) |
+| **Killua Zoldyck** | **Levi Ackerman** | **Eren Yeager** |
+| ![Killua Zoldyck](previews/killua.jpg) | ![Levi Ackerman](previews/levi.jpg) | ![Eren Yeager](previews/eren.jpg) |
 
 ## Highlights
 
@@ -24,7 +26,7 @@ A curated collection of **9 theatrical dark-mode anime UI themes** with **60fps 
 
 | Plugin Directory | Themes Included |
 | :--- | :--- |
-| `plugins/anime-legends` | All **9 animated anime themes** in one bundle: **Uchiha Itachi**, **Uchiha Madara**, **Gojo Satoru**, **Ryomen Sukuna**, **Sung Jin-Woo**, **Roronoa Zoro**, **Luffy Gear 5**, **Ichigo Kurosaki**, **Tanjiro Kamado** |
+| `plugins/anime-legends` | All **12 animated anime themes** in one bundle: **Uchiha Itachi**, **Uchiha Madara**, **Gojo Satoru**, **Ryomen Sukuna**, **Sung Jin-Woo**, **Roronoa Zoro**, **Luffy Gear 5**, **Ichigo Kurosaki**, **Tanjiro Kamado**, **Killua Zoldyck**, **Levi Ackerman**, **Eren Yeager** |
 | `plugins/daily-anime` | **Daily Anime** — Auto-rotating preset pulling from all themes inside `anime-legends` |
 
 ## Quick Install
